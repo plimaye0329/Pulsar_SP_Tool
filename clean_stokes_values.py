@@ -13,7 +13,7 @@ input_dir = "./"        # folder with .spcal files
 output_csv = "polarization_stats.csv"
 pdv_cmd = "pdv"             # or full path inside container
 
-files = sorted(glob.glob(os.path.join(input_dir, "*.spcal")))
+files = sorted(glob.glob(os.path.join(input_dir, "*.clfd")))
 if not files:
     print(f"No .spcal files found in {input_dir}")
     exit(1)
